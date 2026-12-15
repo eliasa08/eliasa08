@@ -98,17 +98,6 @@ More projects coming soon!
 
 ---
 
-# 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/elias08">
-
-
-</div>
-
----
-
 # 💡 DEVELOPER QUOTE
 
 <div align="center">
