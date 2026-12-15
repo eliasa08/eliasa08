@@ -63,37 +63,11 @@ I enjoy learning new things, experimenting with code and creating projects that 
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elias08&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</div>
+
 
 ---
 
-# 🔥 GITHUB STREAK
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=elias08&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 📈 CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=elias08&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-# 🏆 GITHUB TROPHIES
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=elias08&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
-
-</div>
 
 ---
 
