@@ -55,34 +55,8 @@ I enjoy learning new things, experimenting with code and creating projects that 
 
 ---
 
-# 📊 GITHUB STATISTICS
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=elias08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=elias08&layout=compact&theme=tokyonight&hide_border=true"/>
-
-
-
----
-
-
-
----
-
-# 🚀 MY PROJECTS
-
-### 📻 Escape Web Radio
-
-My personal web radio project.
-
-- 🎵 Online radio broadcasting
-- 🌐 Web radio website
-- 🎙️ Radio production
-- 💻 Digital media project
-
 🔗 Website: https://escapewebradio.vercel.app/
+             https://eliasa08.netlify.app/
 
 ### 💻 Programming Projects
 
@@ -132,7 +106,7 @@ More projects coming soon!
 <img src="https://img.shields.io/badge/GitHub-elias08-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://escapewebradio.vercel.app/">
+<a href="https://https://eliasa08.netlify.app//">
 <img src="https://img.shields.io/badge/Escape%20Web%20Radio-Visit%20Website-00AEEF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
