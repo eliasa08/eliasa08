@@ -103,8 +103,7 @@ More projects coming soon!
 <div align="center">
 
 <a href="https://github.com/elias08">
-<img src="https://img.shields.io/badge/GitHub-elias08-181717?style=for-the-badge&logo=github"/>
-</a>
+
 
 </div>
 
