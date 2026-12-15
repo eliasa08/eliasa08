@@ -106,10 +106,6 @@ More projects coming soon!
 <img src="https://img.shields.io/badge/GitHub-elias08-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://https://eliasa08.netlify.app//">
-<img src="https://img.shields.io/badge/Escape%20Web%20Radio-Visit%20Website-00AEEF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
 </div>
 
 ---
