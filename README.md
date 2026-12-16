@@ -55,14 +55,9 @@ I enjoy learning new things, experimenting with code and creating projects that 
 
 ---
 
-🔗 Website: https://escapewebradio.vercel.app/
-             https://eliasa08.netlify.app/
+🔗 Website:  https://eliasa08.netlify.app/  
+            https://escaperadio.vercel.app/
 
-### 💻 Programming Projects
-
-Personal programming projects created while learning and experimenting with different technologies.
-
-More projects coming soon!
 
 ---
 
