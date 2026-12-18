@@ -33,64 +33,10 @@ I enjoy learning new things, experimenting with code and creating projects that 
 
 ---
 
-# 🛠️ TECHNOLOGIES & TOOLS
-
-### 💻 Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
-</p>
-
-### ⚙️ Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=vscode,git,github,windows" />
-</p>
-
-### 📚 Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
-</p>
-
----
-
 ##🔗 Websites: 
 https://eliasa08.netlify.app/  
 https://escaperadio.vercel.app/
 https://trash-timeline.vercel.app
-
----
-
-# 🎯 MY GOALS
-
-- [ ] Master Python fundamentals
-- [ ] Learn advanced Python
-- [ ] Improve my HTML and CSS skills
-- [ ] Learn JavaScript
-- [ ] Build my own applications
-- [ ] Develop a personal portfolio website
-- [ ] Create open-source projects
-- [ ] Improve my GitHub profile
-- [ ] Learn software development professionally
-- [ ] Work on larger programming projects
-
----
-
-# 🧠 MY LEARNING ROADMAP
-
-<div align="center">
-
-| Technology | Goal |
-|---|---|
-| Python | Learning 🟡 |
-| HTML | Learning 🟡 |
-| CSS | Learning 🟡 |
-| JavaScript | Exploring 🔵 |
-| Git & GitHub | Practicing 🟡 |
-| Web Development | Exploring 🔵 |
-
-</div>
 
 ---
 
